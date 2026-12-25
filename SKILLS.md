@@ -34,7 +34,7 @@
 - muse-active-learning — 主動學習路由
 - muse4ai / muse_mail_watcher / pending_box / nuwa_skill / china_life_skills — 其他已裝技能
 
-- token-saver — 省 token 行為規矩（2026-12-25 自建；RTK/Headroom/Caveman 插唔入 Muse runtime，原理吸收、工具唔裝）
+- token-saver — 省 token 行為規矩（2026-12-25 自建試行，唔掂即刪；RTK/Headroom/Caveman 插唔入 Muse runtime，原理吸收、工具唔裝）
 
 ## 評估中（未安裝）
 - DeskDive — 只評估，repo 太新、Windows 未簽名、直控桌面
