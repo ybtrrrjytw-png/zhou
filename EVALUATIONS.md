@@ -10,3 +10,4 @@
 | pydantic/monty | Python 子集沙箱 | 只評估 | 穩定版，但現有腳本要檔案/網絡，子集用唔上 |
 | frontend-slides | 簡報技能 | 保留參考 | 部署要 Vercel 登入，預設停用，另行批准先開 |
 | rea-video CLI | 視頻拆解 | 唔裝 | 用戶已決定唔裝，只留技能文件 |
+| RTK / Headroom / Caveman / context-mode | 省 token | 唔裝，原理吸收 | 靠 Claude Code hook 或 API proxy，插唔入 Muse runtime；等效做法入 token-saver 技能 |
